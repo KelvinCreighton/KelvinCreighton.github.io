@@ -1120,7 +1120,8 @@ h3[id] {
 .resume-work-grid a:nth-child(4n + 4) { background-image: var(--card-grain-texture), var(--card-surface-gradient-4); }
 .resume-work-grid a:hover { z-index: 1; transform: scale(1.02); color: var(--accent); text-decoration: none; }
 .resume-work-grid h3 { display: flex; align-items: center; gap: 9px; margin: 0 0 8px; font: 400 var(--type-card-heading)/1.25 var(--serif); }
-.resume-work-grid h3 svg { width: 19px; height: 19px; flex: 0 0 19px; color: var(--signal); stroke-width: 1.7; }
+.resume-work-grid h3 svg { width: 19px; height: 19px; flex: 0 0 19px; color: var(--signal); stroke-width: 1.7; transition: color 180ms ease; }
+.resume-work-grid a:is(:hover, :focus-visible) h3 svg { color: var(--accent); }
 .resume-work-grid p { margin: 0; font-size: var(--type-ui); line-height: 1.6; color: var(--muted); }
 .resume-work-grid strong { color: var(--ink); }
 .resume-summary dl > div > :not(.card-hit-area),

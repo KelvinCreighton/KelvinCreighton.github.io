@@ -152,12 +152,10 @@
 .topic-index .field-mark {
   transition:
     transform 220ms ease,
-    filter 220ms ease,
     color 220ms ease;
 }
 .topic-index li:is(:hover, :focus-within) .field-mark {
   color: var(--accent);
-  filter: drop-shadow(0 0 6px rgb(224 166 120 / 55%));
 }
 .button.primary:hover {
   box-shadow:
